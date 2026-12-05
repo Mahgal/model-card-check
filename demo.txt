@@ -1,0 +1,29 @@
+model card audit: sparse_card.md
+
+check                                  weight  status
+----------------------------------------------------------
+License stated                             20  MISSING (critical)
+Architecture / model type stated           10  MISSING
+Context length stated                      10  MISSING
+Intended use section                       10  MISSING
+Limitations section                        10  MISSING
+Evaluation results with numbers            15  MISSING
+Training data described                    10  MISSING
+Languages listed                            5  MISSING
+Safety / bias notes                         5  MISSING
+Usage example (code block)                  5  MISSING
+----------------------------------------------------------
+score: 0/100 (minimum 60)
+fix before publishing:
+  - License stated
+  - Architecture / model type stated
+  - Context length stated
+  - Intended use section
+  - Limitations section
+  - Evaluation results with numbers
+  - Training data described
+  - Languages listed
+  - Safety / bias notes
+  - Usage example (code block)
+
+result: FAIL (critical item missing)
